@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/MiPortafolioFIBO/static/css/main.4aeb8e36.css",
+    "main.js": "/MiPortafolioFIBO/static/js/main.b9a5b083.js",
+    "index.html": "/MiPortafolioFIBO/index.html",
+    "main.4aeb8e36.css.map": "/MiPortafolioFIBO/static/css/main.4aeb8e36.css.map",
+    "main.b9a5b083.js.map": "/MiPortafolioFIBO/static/js/main.b9a5b083.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4aeb8e36.css",
+    "static/js/main.b9a5b083.js"
+  ]
+}
